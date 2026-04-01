@@ -1,0 +1,220 @@
+<div class="max-w-[1280px] mx-auto flex flex-col gap-8">
+
+    <div class="flex items-end justify-between">
+        <div>
+            <h2 class="text-2xl font-bold text-text-main">Resumen del Dashboard</h2>
+            <p class="text-text-secondary text-sm mt-1">Bienvenido, Dr. Silva. Aquí está el resumen de su farmacia.</p>
+        </div>
+        <div class="text-sm text-text-secondary">
+            Última actualización: <span class="font-medium text-text-main">Hoy, 10:42 AM</span>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+            <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                    <span class="text-text-secondary text-sm font-medium">Venta Total Hoy</span>
+                    <span class="text-2xl font-bold text-text-main mt-1">$2,450.00</span>
+                </div>
+                <div class="p-2 bg-blue-50 text-primary rounded-lg">
+                    <span class="material-symbols-outlined">payments</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1 text-sm font-medium text-accent-green">
+                <span class="material-symbols-outlined text-[16px]">trending_up</span>
+                <span>+12%</span>
+                <span class="text-text-secondary font-normal ml-1">vs. ayer</span>
+            </div>
+        </div>
+
+        <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+            <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                    <span class="text-text-secondary text-sm font-medium">Tickets Emitidos</span>
+                    <span class="text-2xl font-bold text-text-main mt-1">142</span>
+                </div>
+                <div class="p-2 bg-indigo-50 text-indigo-600 rounded-lg">
+                    <span class="material-symbols-outlined">receipt_long</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1 text-sm font-medium text-accent-green">
+                <span class="material-symbols-outlined text-[16px]">trending_up</span>
+                <span>+5%</span>
+                <span class="text-text-secondary font-normal ml-1">vs. ayer</span>
+            </div>
+        </div>
+
+        <div class="bg-surface rounded-xl p-6 shadow-soft border border-red-100 flex flex-col justify-between h-36 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-red-50 to-transparent rounded-bl-3xl -mr-2 -mt-2"></div>
+            <div class="flex items-start justify-between relative">
+                <div class="flex flex-col">
+                    <span class="text-text-secondary text-sm font-medium">Productos por Vencer</span>
+                    <span class="text-2xl font-bold text-text-main mt-1">12 <span class="text-sm font-normal text-text-secondary">Items</span></span>
+                </div>
+                <div class="p-2 bg-red-50 text-accent-red rounded-lg">
+                    <span class="material-symbols-outlined icon-fill">event_busy</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1 text-sm font-medium text-accent-red relative">
+                <span class="material-symbols-outlined text-[16px]">priority_high</span>
+                <span>Atención</span>
+                <span class="text-text-secondary font-normal ml-1">este mes</span>
+            </div>
+        </div>
+
+        <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+            <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                    <span class="text-text-secondary text-sm font-medium">Stock Crítico</span>
+                    <span class="text-2xl font-bold text-text-main mt-1">8 <span class="text-sm font-normal text-text-secondary">Items</span></span>
+                </div>
+                <div class="p-2 bg-amber-50 text-accent-orange rounded-lg">
+                    <span class="material-symbols-outlined">inventory</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1 text-sm font-medium text-accent-orange">
+                <span class="material-symbols-outlined text-[16px]">warning</span>
+                <span>Stock Bajo</span>
+                <span class="text-text-secondary font-normal ml-1">reponer ahora</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flex-wrap gap-4">
+        <button class="flex-1 min-w-[200px] h-14 bg-primary hover:bg-blue-700 text-white rounded-xl shadow-lg shadow-blue-500/20 flex items-center justify-center gap-3 font-bold transition-all transform hover:-translate-y-0.5">
+            <span class="material-symbols-outlined">add_circle</span>
+            Nueva Venta
+        </button>
+        <button class="flex-1 min-w-[200px] h-14 bg-white hover:bg-emerald-50 text-emerald-600 border border-emerald-200 rounded-xl shadow-sm flex items-center justify-center gap-3 font-bold transition-all hover:border-emerald-300">
+            <span class="material-symbols-outlined">local_shipping</span>
+            Recibir Mercadería
+        </button>
+        <button class="flex-1 min-w-[200px] h-14 bg-white hover:bg-orange-50 text-orange-600 border border-orange-200 rounded-xl shadow-sm flex items-center justify-center gap-3 font-bold transition-all hover:border-orange-300">
+            <span class="material-symbols-outlined">request_quote</span>
+            Registrar Gasto
+        </button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 h-auto lg:h-[400px]">
+        <div class="lg:col-span-3 bg-surface rounded-xl border border-border-color shadow-soft p-6 flex flex-col">
+            <div class="flex items-center justify-between mb-6">
+                <h3 class="text-lg font-bold text-text-main">Ventas por Hora</h3>
+                <select class="text-xs bg-background-light border-none rounded-md py-1 px-2 font-medium text-text-secondary cursor-pointer focus:ring-0">
+                    <option>Hoy</option>
+                    <option>Ayer</option>
+                </select>
+            </div>
+            <div class="flex-1 w-full relative overflow-hidden">
+                <div class="absolute left-0 top-0 bottom-8 w-8 flex flex-col justify-between text-xs text-text-secondary font-medium">
+                    <span>$1k</span>
+                    <span>$750</span>
+                    <span>$500</span>
+                    <span>$250</span>
+                    <span>$0</span>
+                </div>
+                <div class="absolute left-10 right-0 top-2 bottom-6 overflow-hidden">
+                    <div class="w-full h-full flex flex-col justify-between">
+                        <div class="border-b border-dashed border-gray-100 w-full"></div>
+                        <div class="border-b border-dashed border-gray-100 w-full"></div>
+                        <div class="border-b border-dashed border-gray-100 w-full"></div>
+                        <div class="border-b border-dashed border-gray-100 w-full"></div>
+                        <div class="border-b border-gray-200 w-full"></div>
+                    </div>
+                    <svg class="absolute inset-0 w-full h-full" preserveAspectRatio="none" viewBox="0 0 600 130">
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#0055FF; stop-opacity:0.2"></stop>
+                                <stop offset="100%" style="stop-color:#0055FF; stop-opacity:0"></stop>
+                            </linearGradient>
+                        </defs>
+                        <path class="w-full" d="M0,100 C50,80 100,90 150,60 C200,30 250,50 300,20 C350,-10 400,30 450,40 C500,50 550,20 600,30 L600,130 L0,130 Z" fill="url(#gradient)" vector-effect="non-scaling-stroke"></path>
+                        <path d="M0,100 C50,80 100,90 150,60 C200,30 250,50 300,20 C350,-10 400,30 450,40 C500,50 550,20 600,30" fill="none" stroke="#0055FF" stroke-linecap="round" stroke-width="3" vector-effect="non-scaling-stroke"></path>
+                        <circle cx="300" cy="20" fill="white" r="5" stroke="#0055FF" stroke-width="2"></circle>
+                    </svg>
+                    <div class="absolute left-[50%] top-[10%] transform -translate-x-1/2 -translate-y-full bg-text-main text-white text-xs px-2 py-1 rounded mb-2 shadow-lg z-10">
+                        $842.00 (2 PM)
+                        <div class="absolute bottom-[-4px] left-1/2 -translate-x-1/2 w-2 h-2 bg-text-main rotate-45"></div>
+                    </div>
+                </div>
+                <div class="absolute left-10 right-0 bottom-0 flex justify-between text-xs text-text-secondary font-medium px-2">
+                    <span>8am</span>
+                    <span>10am</span>
+                    <span>12pm</span>
+                    <span>2pm</span>
+                    <span>4pm</span>
+                    <span>6pm</span>
+                    <span>8pm</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-2 bg-surface rounded-xl border border-border-color shadow-soft flex flex-col overflow-hidden">
+            <div class="p-4 border-b border-border-color flex items-center justify-between bg-gray-50/50">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-accent-red">alarm</span>
+                    <h3 class="text-base font-bold text-text-main">Alertas de Inventario</h3>
+                </div>
+                <span class="text-xs font-semibold px-2 py-1 bg-red-100 text-red-700 rounded-full">5 Por Vencer</span>
+            </div>
+            <div class="flex-1 overflow-y-auto">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-gray-50 text-xs text-text-secondary uppercase sticky top-0">
+                        <tr>
+                            <th class="px-4 py-3 font-semibold">Medicamento</th>
+                            <th class="px-4 py-3 font-semibold text-right">Lote</th>
+                            <th class="px-4 py-3 font-semibold text-right">Vence</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-4 py-3">
+                                <div class="font-medium text-text-main">Amoxicilina 500mg</div>
+                                <div class="text-xs text-text-secondary">Antibiótico</div>
+                            </td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-mono">B-202X</td>
+                            <td class="px-4 py-3 text-right text-accent-red font-bold">Hoy</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-4 py-3">
+                                <div class="font-medium text-text-main">Ibuprofeno 400mg</div>
+                                <div class="text-xs text-text-secondary">Analgésico</div>
+                            </td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-mono">C-992A</td>
+                            <td class="px-4 py-3 text-right text-accent-red font-medium">Mañana</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-4 py-3">
+                                <div class="font-medium text-text-main">Paracetamol Jarabe</div>
+                                <div class="text-xs text-text-secondary">Pediátrico</div>
+                            </td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-mono">P-1011</td>
+                            <td class="px-4 py-3 text-right text-accent-orange font-medium">3 Días</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-4 py-3">
+                                <div class="font-medium text-text-main">Loratadina 10mg</div>
+                                <div class="text-xs text-text-secondary">Antihistamínico</div>
+                            </td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-mono">L-4420</td>
+                            <td class="px-4 py-3 text-right text-accent-orange font-medium">5 Días</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="px-4 py-3">
+                                <div class="font-medium text-text-main">Omeprazol 20mg</div>
+                                <div class="text-xs text-text-secondary">Gástrico</div>
+                            </td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-mono">O-3321</td>
+                            <td class="px-4 py-3 text-right text-text-secondary font-medium">7 Días</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="p-3 border-t border-border-color bg-gray-50/50 text-center">
+                <button class="text-xs font-bold text-primary hover:underline">Ver todos los vencimientos</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="h-10"></div>
+</div>

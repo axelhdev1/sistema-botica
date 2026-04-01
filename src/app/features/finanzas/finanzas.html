@@ -1,0 +1,316 @@
+<div class="max-w-[1400px] mx-auto flex flex-col gap-8">
+  <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+    <div>
+      <h2 class="text-2xl font-bold text-text-main">Reportes de Gestión</h2>
+      <p class="text-text-secondary text-sm">Vista detallada del rendimiento financiero</p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-3 items-center bg-white p-1 rounded-xl shadow-sm border border-border-color">
+      <button class="flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-50 text-sm font-medium text-text-main hover:bg-gray-100 transition-colors border border-transparent hover:border-gray-200">
+        <span class="material-symbols-outlined text-[20px] text-text-secondary">calendar_today</span>
+        Este Mes
+        <span class="material-symbols-outlined text-[18px] text-text-secondary ml-1">arrow_drop_down</span>
+      </button>
+      <div class="w-px h-6 bg-gray-200 hidden sm:block"></div>
+      <button class="flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-50 text-sm font-medium text-text-main hover:bg-gray-100 transition-colors border border-transparent hover:border-gray-200">
+        <span class="material-symbols-outlined text-[20px] text-text-secondary">store</span>
+        Todas las Sedes
+        <span class="material-symbols-outlined text-[18px] text-text-secondary ml-1">arrow_drop_down</span>
+      </button>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border-color bg-white text-text-main text-sm font-semibold hover:bg-gray-50 transition-colors shadow-sm">
+        <span class="material-symbols-outlined text-[20px] text-green-600">table_view</span>
+        Descargar Excel
+      </button>
+      <button class="flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border-color bg-white text-text-main text-sm font-semibold hover:bg-gray-50 transition-colors shadow-sm">
+        <span class="material-symbols-outlined text-[20px] text-red-600">picture_as_pdf</span>
+        Imprimir PDF
+      </button>
+    </div>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+    <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+      <div class="flex items-start justify-between">
+        <div class="flex flex-col">
+          <span class="text-text-secondary text-sm font-medium">Venta Bruta Total</span>
+          <span class="text-3xl font-bold text-text-main mt-1 tracking-tight">S/. 12,500</span>
+        </div>
+        <div class="p-2 bg-blue-50 text-primary rounded-lg">
+          <span class="material-symbols-outlined">attach_money</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 text-sm font-medium text-accent-green">
+        <span class="material-symbols-outlined text-[16px]">trending_up</span>
+        <span>+8.2%</span>
+        <span class="text-text-secondary font-normal ml-1">vs. mes anterior</span>
+      </div>
+    </div>
+    <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+      <div class="flex items-start justify-between">
+        <div class="flex flex-col">
+          <span class="text-text-secondary text-sm font-medium">Utilidad Neta</span>
+          <span class="text-3xl font-bold text-accent-green mt-1 tracking-tight">S/. 3,200</span>
+        </div>
+        <div class="p-2 bg-emerald-50 text-emerald-600 rounded-lg">
+          <span class="material-symbols-outlined">savings</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 text-sm font-medium text-accent-green">
+        <span class="material-symbols-outlined text-[16px]">trending_up</span>
+        <span>25.6%</span>
+        <span class="text-text-secondary font-normal ml-1">margen neto</span>
+      </div>
+    </div>
+    <div class="bg-surface rounded-xl p-6 shadow-soft border border-border-color flex flex-col justify-between h-36">
+      <div class="flex items-start justify-between">
+        <div class="flex flex-col">
+          <span class="text-text-secondary text-sm font-medium">Ticket Promedio</span>
+          <span class="text-3xl font-bold text-text-main mt-1 tracking-tight">S/. 45.00</span>
+        </div>
+        <div class="p-2 bg-purple-50 text-purple-600 rounded-lg">
+          <span class="material-symbols-outlined">receipt</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 text-sm font-medium text-text-secondary">
+        <span class="material-symbols-outlined text-[16px]">remove</span>
+        <span>0%</span>
+        <span class="text-text-secondary font-normal ml-1">estable</span>
+      </div>
+    </div>
+    <div class="bg-surface rounded-xl p-6 shadow-soft border border-red-100 flex flex-col justify-between h-36 relative overflow-hidden">
+      <div class="absolute -right-6 -top-6 w-20 h-20 bg-red-50 rounded-full blur-xl opacity-60"></div>
+      <div class="flex items-start justify-between relative">
+        <div class="flex flex-col">
+          <span class="text-text-secondary text-sm font-medium">Gastos Operativos</span>
+          <span class="text-3xl font-bold text-accent-red mt-1 tracking-tight">S/. 800</span>
+        </div>
+        <div class="p-2 bg-red-50 text-accent-red rounded-lg">
+          <span class="material-symbols-outlined">trending_down</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 text-sm font-medium text-accent-red relative">
+        <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+        <span>+2%</span>
+        <span class="text-text-secondary font-normal ml-1">alerta leve</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col lg:flex-row gap-6 h-auto lg:h-[420px]">
+    <div class="w-full lg:w-3/5 bg-surface rounded-xl border border-border-color shadow-soft p-6 flex flex-col">
+      <div class="flex items-center justify-between mb-6">
+        <h3 class="text-lg font-bold text-text-main">Tendencia de Ventas Diarias</h3>
+        <div class="flex items-center gap-2">
+          <span class="size-2 rounded-full bg-primary"></span>
+          <span class="text-xs text-text-secondary">Venta Real</span>
+        </div>
+      </div>
+      <div class="flex-1 w-full relative">
+        <div class="absolute inset-0 flex flex-col justify-between text-xs text-text-secondary font-medium pb-6 pl-8">
+          <div class="w-full border-b border-dashed border-gray-100 h-0 relative"><span class="absolute -left-8 -top-2">3k</span></div>
+          <div class="w-full border-b border-dashed border-gray-100 h-0 relative"><span class="absolute -left-8 -top-2">2k</span></div>
+          <div class="w-full border-b border-dashed border-gray-100 h-0 relative"><span class="absolute -left-8 -top-2">1k</span></div>
+          <div class="w-full border-b border-gray-200 h-0 relative"><span class="absolute -left-8 -top-2">0</span></div>
+        </div>
+        <div class="absolute inset-0 pb-6 pl-8">
+          <svg class="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 600 200">
+            <defs>
+              <linearGradient id="salesGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#0055FF; stop-opacity:0.25"></stop>
+                <stop offset="100%" style="stop-color:#0055FF; stop-opacity:0"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M0,180 C50,160 100,170 150,140 C200,110 250,130 300,90 C350,50 400,70 450,40 C500,20 550,50 600,30 L600,200 L0,200 Z" fill="url(#salesGradient)"></path>
+            <path d="M0,180 C50,160 100,170 150,140 C200,110 250,130 300,90 C350,50 400,70 450,40 C500,20 550,50 600,30" fill="none" stroke="#0055FF" stroke-linecap="round" stroke-width="3" vector-effect="non-scaling-stroke"></path>
+            <circle cx="450" cy="40" fill="white" r="5" stroke="#0055FF" stroke-width="2.5"></circle>
+          </svg>
+          <div class="absolute top-[15%] left-[75%] transform -translate-x-1/2 bg-text-main text-white text-xs font-bold py-1 px-2 rounded shadow-lg pointer-events-none">
+            S/. 2,850
+          </div>
+        </div>
+        <div class="absolute bottom-0 left-8 right-0 flex justify-between text-xs text-text-secondary mt-2">
+          <span>01 May</span>
+          <span>05 May</span>
+          <span>10 May</span>
+          <span>15 May</span>
+          <span>20 May</span>
+          <span>25 May</span>
+          <span>30 May</span>
+        </div>
+      </div>
+    </div>
+    <div class="w-full lg:w-2/5 bg-surface rounded-xl border border-border-color shadow-soft p-6 flex flex-col">
+      <h3 class="text-lg font-bold text-text-main mb-4">Métodos de Pago</h3>
+      <div class="flex-1 flex flex-col items-center justify-center relative">
+        <div class="relative w-48 h-48">
+          <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#8B5CF6" stroke-dasharray="63 188" stroke-dashoffset="0" stroke-width="12"></circle>
+            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#0055FF" stroke-dasharray="88 163" stroke-dashoffset="-63" stroke-width="12"></circle>
+            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#10B981" stroke-dasharray="100 151" stroke-dashoffset="-151" stroke-width="12"></circle>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center">
+            <span class="text-xs text-text-secondary font-medium">Total</span>
+            <span class="text-xl font-bold text-text-main">1,240</span>
+            <span class="text-[10px] text-text-secondary">Transacciones</span>
+          </div>
+        </div>
+        <div class="w-full mt-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="size-3 rounded-full bg-emerald-500"></span>
+              <span class="text-sm text-text-main font-medium">Efectivo</span>
+            </div>
+            <span class="text-sm font-bold text-text-secondary">40%</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="size-3 rounded-full bg-primary"></span>
+              <span class="text-sm text-text-main font-medium">Visa / Mastercard</span>
+            </div>
+            <span class="text-sm font-bold text-text-secondary">35%</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="size-3 rounded-full bg-violet-500"></span>
+              <span class="text-sm text-text-main font-medium">Yape / Plin</span>
+            </div>
+            <span class="text-sm font-bold text-text-secondary">25%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="bg-surface rounded-xl border border-border-color shadow-soft overflow-hidden">
+    <div class="p-6 border-b border-border-color flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-text-secondary">history</span>
+        <h3 class="text-lg font-bold text-text-main">Historial de Cierres de Caja</h3>
+      </div>
+      <button class="text-sm font-bold text-primary hover:text-blue-700 transition-colors">
+        Ver todo el historial
+      </button>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-gray-50 text-xs font-semibold text-text-secondary uppercase tracking-wider">
+          <tr>
+            <th class="px-6 py-4">Fecha / Hora</th>
+            <th class="px-6 py-4">Cajero</th>
+            <th class="px-6 py-4 text-right">Caja Inicial</th>
+            <th class="px-6 py-4 text-right">Ventas Totales</th>
+            <th class="px-6 py-4 text-right">Diferencia</th>
+            <th class="px-6 py-4 text-center">Estado</th>
+            <th class="px-6 py-4 text-center">Acciones</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100 text-sm">
+          <tr class="hover:bg-gray-50/50 transition-colors group">
+            <td class="px-6 py-4 text-text-main font-medium">
+              Hoy, 14:00 PM
+            </td>
+            <td class="px-6 py-4">
+              <div class="flex items-center gap-2">
+                <div class="size-6 rounded-full bg-primary/10 text-primary text-[10px] font-bold flex items-center justify-center">MR</div>
+                <span class="text-text-secondary">Maria R.</span>
+              </div>
+            </td>
+            <td class="px-6 py-4 text-right text-text-secondary font-mono">S/. 200.00</td>
+            <td class="px-6 py-4 text-right text-text-main font-bold font-mono">S/. 1,850.50</td>
+            <td class="px-6 py-4 text-right font-bold text-accent-green font-mono">S/. 0.00</td>
+            <td class="px-6 py-4 text-center">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600 border border-gray-200">
+                Cerrado
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center">
+              <button class="text-text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </td>
+          </tr>
+          <tr class="hover:bg-gray-50/50 transition-colors group">
+            <td class="px-6 py-4 text-text-main font-medium">
+              Ayer, 22:00 PM
+            </td>
+            <td class="px-6 py-4">
+              <div class="flex items-center gap-2">
+                <div class="size-6 rounded-full bg-orange-100 text-orange-600 text-[10px] font-bold flex items-center justify-center">JL</div>
+                <span class="text-text-secondary">Juan L.</span>
+              </div>
+            </td>
+            <td class="px-6 py-4 text-right text-text-secondary font-mono">S/. 200.00</td>
+            <td class="px-6 py-4 text-right text-text-main font-bold font-mono">S/. 3,420.00</td>
+            <td class="px-6 py-4 text-right font-bold text-accent-red font-mono">- S/. 10.50</td>
+            <td class="px-6 py-4 text-center">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600 border border-gray-200">
+                Cerrado
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center">
+              <button class="text-text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </td>
+          </tr>
+          <tr class="hover:bg-gray-50/50 transition-colors group">
+            <td class="px-6 py-4 text-text-main font-medium">
+              Ayer, 13:30 PM
+            </td>
+            <td class="px-6 py-4">
+              <div class="flex items-center gap-2">
+                <div class="size-6 rounded-full bg-primary/10 text-primary text-[10px] font-bold flex items-center justify-center">MR</div>
+                <span class="text-text-secondary">Maria R.</span>
+              </div>
+            </td>
+            <td class="px-6 py-4 text-right text-text-secondary font-mono">S/. 200.00</td>
+            <td class="px-6 py-4 text-right text-text-main font-bold font-mono">S/. 1,240.00</td>
+            <td class="px-6 py-4 text-right font-bold text-accent-green font-mono">S/. 0.00</td>
+            <td class="px-6 py-4 text-center">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600 border border-gray-200">
+                Cerrado
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center">
+              <button class="text-text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </td>
+          </tr>
+          <tr class="bg-blue-50/30 hover:bg-blue-50/60 transition-colors group">
+            <td class="px-6 py-4 text-text-main font-medium">
+              Hoy, En curso
+            </td>
+            <td class="px-6 py-4">
+              <div class="flex items-center gap-2">
+                <div class="size-6 rounded-full bg-green-100 text-green-600 text-[10px] font-bold flex items-center justify-center">CS</div>
+                <span class="text-text-secondary">Carlos S.</span>
+              </div>
+            </td>
+            <td class="px-6 py-4 text-right text-text-secondary font-mono">S/. 200.00</td>
+            <td class="px-6 py-4 text-right text-text-main font-bold font-mono">S/. 840.00</td>
+            <td class="px-6 py-4 text-right font-bold text-text-secondary font-mono">---</td>
+            <td class="px-6 py-4 text-center">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700 border border-green-200 animate-pulse">
+                Abierto
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center">
+              <button class="text-text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-[20px]">edit</span>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="p-4 border-t border-border-color bg-gray-50 flex justify-center">
+      <nav class="flex items-center gap-1">
+        <button class="p-1 rounded hover:bg-gray-200 text-text-secondary disabled:opacity-50"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+        <button class="px-3 py-1 rounded bg-primary text-white text-xs font-bold">1</button>
+        <button class="px-3 py-1 rounded hover:bg-gray-200 text-text-secondary text-xs font-medium">2</button>
+        <button class="px-3 py-1 rounded hover:bg-gray-200 text-text-secondary text-xs font-medium">3</button>
+        <button class="p-1 rounded hover:bg-gray-200 text-text-secondary"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+      </nav>
+    </div>
+  </div>
+  <div class="h-10"></div>
+</div>
